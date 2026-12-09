@@ -73,7 +73,8 @@ for the lighter ones. **The hour matters far less than line 1.**
 Build a list from `watchlist.md`. If it has fewer than 20 people, offer to
 find more with Agent Reach (`mcporter call linkedin.search_people
 keywords="founder AI" location="India"`, a few searches at most, inside the
-40-reads-a-day cap in `../../shared/rules.md` §5). Show the candidates; add
+40-reads-a-day cap in `../../shared/rules.md` §5). Audit each candidate with
+`../../shared/people-audit.md` (6+ to suggest), show the scores, and add
 only the ones the user picks.
 
 Per day, about **7 comments and 9 likes**, spread across:

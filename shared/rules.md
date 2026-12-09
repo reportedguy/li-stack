@@ -18,7 +18,8 @@ or shared by accident:
   swipe.md        annotated examples from creators     (filled by /li-hook-extract)
   plan.md         this week's plan                     (written by /li-plan)
   log.md          every post you shipped + results     (written by /li-post, /li-audit)
-  watchlist.md    founders/builders you follow closely (used by /li-monitor, /li-plan)
+  watchlist.md    founders/builders you follow closely (used by /li-monitor, /li-plan);
+                  audited with shared/people-audit.md before anyone is added
   queue/          approved posts waiting for their time (written by /li-post, sent by /li-publish)
   images/         images you generated for queued posts (you drop them here)
   secrets/        your LinkedIn API token              (written by /li-publish setup; never shown, never in git)

@@ -56,15 +56,17 @@ FOLLOW UP (high)
   {{name}}, {{headline}}   commented: "{{short quote}}"   → reply in thread / connect with a note (/li-dm)
   ...
 
-ADD TO WATCHLIST?
-  {{name}}  {{why}}
+ADD TO WATCHLIST?  (audited with ../../shared/people-audit.md)
+  {{name}}  {{score}}/10  {{type}}  {{why}}
+  not added: {{name}} {{score}}/10, {{reason}}
 
 WHAT IT SAYS
   {{one finding, with the numbers}}
 ```
 
 Then:
-- Add people to `watchlist.md` **only** the ones the user picks.
+- Audit every candidate with `../../shared/people-audit.md` first (6+ to
+  suggest), then add to `watchlist.md` **only** the ones the user picks.
 - Append the MIX line to the post's row notes in log.md so `/li-audit` can
   use it.
 - Store names and headlines only, never full profiles.

@@ -90,7 +90,9 @@ part people reply to.
 ## Batch mode (daily engagement round)
 
 1. Ask for the day's posts pasted in one message, **each with its link**
-   (from `/li-monitor` or the user's feed). Posts to like but not comment
+   (from `/li-monitor` or the user's feed). **Same-day posts only:** comment
+   on a post the day it was published (authors reply far more on day one).
+   Build the list on the day it will be used, never the night before. Posts to like but not comment
    on can be just a link and the author.
 2. Return one comment each, in one block, with the type label.
 3. Mix the types across the batch.
@@ -110,7 +112,11 @@ part people reply to.
 6. Commenting on the same 3 people every day is visible and looks like what
    it is; check *Comments given* before choosing.
 
-**Who to comment on** (from `/li-plan` and `watchlist.md`): reach (founders
+**Who to comment on:** not only `watchlist.md`. Anyone in today's feed or
+search results can be picked, connection or not, if they pass the quick audit
+in `../../shared/people-audit.md` (5+ for a one-off comment; watchlist
+people already passed). Mix roughly half watchlist, half new people, and
+suggest adding a new person who scores 6+. Types: reach (founders
 and builders with the audience you want), peers (builders at your level who
 reply), targets (founders you'd like to know). About 7 comments and 9 likes a
 day. Comment early: before a post has 20 comments, or nobody sees yours.
